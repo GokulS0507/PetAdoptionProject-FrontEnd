@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Adoption</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🐾 PetAdopt</div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Find Your Perfect Pet</h1>
+    <p>Adopt a loving friend today — because every pet deserves a home ❤️</p>
+    <div class="search-filter">
+      <input type="text" id="searchInput" placeholder="Search pets by name or breed..." />
+      <select id="typeFilter">
+        <option value="All">All Types</option>
+        <option value="Dog">Dog</option>
+        <option value="Rabbit">Rabbit</option>
+        <option value="Parrot">Parrot</option>
+        <option value="Fish">Fish</option>
+        <option value="Hamster">Hamster</option>
+        <option value="Turtle">Turtle</option>
+        <option value="Goat">Goat</option>
+        <option value="Sheep">Sheep</option>
+        <option value="Duck">Duck</option>
+        <option value="Guinea Pig">Guinea Pig</option>
+      </select>
+    </div>
+  </section>
+
+  <section id="petsContainer" class="pet-grid"></section>
+
+  <!-- Adopt Modal -->
+  <div id="adoptModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Adopt Your New Friend 🐶</h2>
+      <form id="adoptForm">
+        <input type="text" id="petName" readonly />
+        <input type="text" id="userName" placeholder="Your Name" required />
+        <input type="email" id="userEmail" placeholder="Your Email" required />
+        <button type="submit">Confirm Adoption</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 PetAdopt — Bringing joy, one pet at a time.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

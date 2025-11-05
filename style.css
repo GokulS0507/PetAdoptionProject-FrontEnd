@@ -1,0 +1,86 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Poppins", sans-serif; }
+
+body { background-color: #fefefe; color: #333; }
+
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 2rem; position: sticky; top: 0; z-index: 100;
+}
+
+.logo { font-size: 1.5rem; font-weight: 700; color: #ff6b6b; }
+
+nav a {
+  text-decoration: none; color: #333; margin-left: 1.5rem; font-weight: 500;
+}
+
+nav a.active, nav a:hover { color: #ff6b6b; }
+
+.hero {
+  text-align: center; padding: 4rem 1rem;
+  background: linear-gradient(to right, #ffe6e6, #fff);
+}
+
+.hero h1 { font-size: 2.5rem; color: #ff6b6b; }
+.hero p { font-size: 1.1rem; margin-top: 0.5rem; }
+
+.search-filter { margin-top: 1.5rem; display: flex; justify-content: center; gap: 0.5rem; }
+.search-filter input, .search-filter select {
+  padding: 0.6rem 1rem; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem;
+}
+
+.pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem; padding: 2rem;
+}
+
+.pet-card {
+  background: #fff; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden; transition: transform 0.3s ease;
+}
+
+.pet-card:hover { transform: scale(1.03); }
+.pet-card img { width: 100%; height: 200px; object-fit: cover; }
+
+.pet-info { padding: 1rem; text-align: center; }
+.pet-info h3 { color: #ff6b6b; margin-bottom: 0.3rem; }
+.pet-info p { color: #555; font-size: 0.9rem; }
+
+.adopt-btn {
+  background-color: #ff6b6b; color: #fff; border: none;
+  border-radius: 8px; padding: 0.5rem 1rem; cursor: pointer; margin-top: 0.5rem;
+}
+
+.adopt-btn:hover { background-color: #ff4c4c; }
+
+/* Modal */
+.modal {
+  display: none; position: fixed; z-index: 999; left: 0; top: 0;
+  width: 100%; height: 100%; background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background-color: #fff; margin: 10% auto; padding: 2rem; border-radius: 12px;
+  width: 90%; max-width: 400px; text-align: center;
+}
+
+.close { float: right; font-size: 1.5rem; cursor: pointer; }
+.modal-content input {
+  width: 90%; padding: 0.7rem; margin: 0.5rem 0;
+  border: 1px solid #ddd; border-radius: 6px;
+}
+.modal-content button {
+  background-color: #ff6b6b; color: white; padding: 0.6rem 1.2rem;
+  border: none; border-radius: 8px; cursor: pointer;
+}
+
+footer { text-align: center; padding: 1rem; background-color: #fff;
+  color: #555; font-size: 0.9rem; border-top: 1px solid #eee; }
+
+.about-section {
+  padding: 3rem 2rem; text-align: center; background-color: #fffdfd;
+}
+.about-section h1 { color: #ff6b6b; margin-bottom: 1rem; }
+.about-section p { margin-bottom: 1rem; font-size: 1rem; color: #444; }
