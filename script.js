@@ -1,5 +1,7 @@
-const backendURL = "http://localhost:8080/pets";
+// Use localhost URL for your backend
+const backendURL = "http://localhost:8080/pets";  // changed to localhost
 
+// Fallback pets with fixed images
 const fallbackPets = [
   { "id": 1, "name": "Buddy", "type": "Dog", "breed": "Labrador", "age": 3, "imageURL": "https://placedog.net/500/400?id=101" },
   { "id": 2, "name": "Max", "type": "Dog", "breed": "Golden Retriever", "age": 2, "imageURL": "https://placedog.net/500/400?id=102" },
@@ -11,7 +13,7 @@ const fallbackPets = [
   { "id": 8, "name": "Milo", "type": "Dog", "breed": "Border Collie", "age": 4, "imageURL": "https://placedog.net/500/400?id=108" },
   { "id": 9, "name": "Bailey", "type": "Dog", "breed": "Siberian Husky", "age": 5, "imageURL": "https://placedog.net/500/400?id=109" },
   { "id": 10, "name": "Luna", "type": "Dog", "breed": "Dalmatian", "age": 2, "imageURL": "https://placedog.net/500/400?id=110" },
-  
+  // Add more pets if needed, using Picsum/lock or PlaceDog/Kitten for fixed images
 ];
 
 const petsContainer = document.getElementById("petsContainer");
