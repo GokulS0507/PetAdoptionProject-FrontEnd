@@ -2,7 +2,9 @@
 const backendURL = "http://localhost:8080/pets";  // changed to localhost
 
 // Fallback pets with fixed images
+
 const fallbackPets = [
+  // Dogs (placedog.net — fully static, guaranteed to work)
   { "id": 1, "name": "Buddy", "type": "Dog", "breed": "Labrador", "age": 3, "imageURL": "https://placedog.net/500/400?id=101" },
   { "id": 2, "name": "Max", "type": "Dog", "breed": "Golden Retriever", "age": 2, "imageURL": "https://placedog.net/500/400?id=102" },
   { "id": 3, "name": "Charlie", "type": "Dog", "breed": "Beagle", "age": 4, "imageURL": "https://placedog.net/500/400?id=103" },
@@ -13,7 +15,21 @@ const fallbackPets = [
   { "id": 8, "name": "Milo", "type": "Dog", "breed": "Border Collie", "age": 4, "imageURL": "https://placedog.net/500/400?id=108" },
   { "id": 9, "name": "Bailey", "type": "Dog", "breed": "Siberian Husky", "age": 5, "imageURL": "https://placedog.net/500/400?id=109" },
   { "id": 10, "name": "Luna", "type": "Dog", "breed": "Dalmatian", "age": 2, "imageURL": "https://placedog.net/500/400?id=110" },
-  // Add more pets if needed, using Picsum/lock or PlaceDog/Kitten for fixed images
+  { "id": 11, "name": "Bella", "type": "Dog", "breed": "Shih Tzu", "age": 3, "imageURL": "https://placedog.net/500/400?id=111" },
+  { "id": 12, "name": "Sadie", "type": "Dog", "breed": "Cocker Spaniel", "age": 4, "imageURL": "https://placedog.net/500/400?id=112" },
+  { "id": 13, "name": "Toby", "type": "Dog", "breed": "Jack Russell Terrier", "age": 2, "imageURL": "https://placedog.net/500/400?id=113" },
+  { "id": 14, "name": "Zoe", "type": "Dog", "breed": "Boxer", "age": 3, "imageURL": "https://placedog.net/500/400?id=114" },
+  { "id": 15, "name": "Sophie", "type": "Dog", "breed": "Beagle", "age": 2, "imageURL": "https://placedog.net/500/400?id=115" },
+  { "id": 16, "name": "Buddy", "type": "Dog", "breed": "Chihuahua", "age": 3, "imageURL": "https://placedog.net/500/400?id=116" },
+  { "id": 17, "name": "Rocky", "type": "Dog", "breed": "German Shepherd", "age": 5, "imageURL": "https://placedog.net/500/400?id=117" },
+  { "id": 18, "name": "Buster", "type": "Dog", "breed": "Bull Terrier", "age": 4, "imageURL": "https://placedog.net/500/400?id=118" },
+  { "id": 19, "name": "Duke", "type": "Dog", "breed": "Doberman Pinscher", "age": 6, "imageURL": "https://placedog.net/500/400?id=119" },
+  { "id": 20, "name": "Harley", "type": "Dog", "breed": "Rottweiler", "age": 5, "imageURL": "https://placedog.net/500/400?id=120" },
+  { "id": 21, "name": "Lilly", "type": "Dog", "breed": "Yorkshire Terrier", "age": 2, "imageURL": "https://placedog.net/500/400?id=121" },
+  { "id": 22, "name": "Maggie", "type": "Dog", "breed": "English Bulldog", "age": 4, "imageURL": "https://placedog.net/500/400?id=122" },
+  { "id": 23, "name": "Jackie", "type": "Dog", "breed": "Shih Tzu", "age": 3, "imageURL": "https://placedog.net/500/400?id=123" },
+  { "id": 24, "name": "Rosie", "type": "Dog", "breed": "Poodle", "age": 1, "imageURL": "https://placedog.net/500/400?id=124" },
+  { "id": 25, "name": "Samson", "type": "Dog", "breed": "Great Dane", "age": 6, "imageURL": "https://placedog.net/500/400?id=125" }
 ];
 
 const petsContainer = document.getElementById("petsContainer");
